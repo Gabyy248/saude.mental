@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Diário Emocional</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🧠 Diário Emocional</h1>
+    <p>Registre como foi seu dia</p>
+  </header>
+
+  <main>
+    <textarea id="texto" placeholder="Como você está se sentindo hoje?"></textarea>
+    
+    <div class="acoes">
+      <button onclick="salvarEntrada()">Salvar</button>
+      <button onclick="verHistorico()">Ver Histórico</button>
+    </div>
+
+    <div id="alerta" class="alerta oculto">
+      ⚠️ Você registrou 3 dias seguidos!  
+      <button onclick="abrirQuestionario()">Responder Questionário</button>
+    </div>
+
+    <div id="historico"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
